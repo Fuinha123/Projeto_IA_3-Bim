@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Black Jack</title>
+        <link rel="stylesheet" href="blackjack.css">
+        <script src="blackjack.js"></script>
+    </head>
+
+    <ul>
+             <button class="game-button" onclick="location.href='frontpage.html'">Página principal</button>
+        </ul>
+
+
+    <body>
+        <h2>Crupiê: <span id="dealer-sum"></span></h2>
+        <div id="dealer-cards">
+            <img id="hidden" src="./cartas/BACK.png">
+        </div>
+
+        <h2>Você: <span id="your-sum"></span></h2>
+        <div id="your-cards"></div>
+
+        <br>
+        <button id="hit">Pedir</button>
+        <button id="stay">Ficar</button>
+        <p id="results"></p>
+
+          <button onclick="location.reload()">🔄 Jogar denovo!</button>
+    </body>
+</html>
